@@ -2,9 +2,9 @@
 
 A reproducible, explainable technical SEO audit system for a fictional e-commerce storefront. It combines a bounded Python crawler, rule-based remediation, a read-only FastAPI interface and an enterprise-style interactive reporting workspace.
 
-**Demo:** open `docs/index.html` or serve the `docs/` folder. GitHub Pages deployment is included; enable GitHub Actions as the Pages source after creating the repository.
+**Demo:** the interactive dashboard is published on GitHub Pages. To explore locally, open `docs/index.html` or serve the `docs/` folder.
 
-[Public dashboard (once GitHub Pages is enabled)](https://dutuvalentin16-dev.github.io/technical-seo-audit-engine/)
+[Live dashboard](https://dutuvalentin16-dev.github.io/technical-seo-audit-engine/)
 
 ## What the project demonstrates
 
