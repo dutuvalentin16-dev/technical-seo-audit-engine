@@ -1,0 +1,33 @@
+url,severity,category,code,evidence,action
+https://store.example.test/missing,Critical,Crawlability,http_error,404,Investigate the response and restore or redirect the URL.
+https://store.example.test/,High,Internal links,broken_internal_link,https://store.example.test/missing,Repair internal links to known HTTP errors.
+https://store.example.test/products/chair,High,Internal links,broken_internal_link,https://store.example.test/missing,Repair internal links to known HTTP errors.
+https://store.example.test/international,High,Indexability,canonical_target_error,https://store.example.test/missing,"Point the canonical to a reachable, appropriate target."
+https://store.example.test/loop-a,High,Crawlability,redirect_problem,Loop or more than five observed hops,"Resolve loops, missing locations or excessive redirect chains."
+https://store.example.test/loop-b,High,Crawlability,redirect_problem,Loop or more than five observed hops,"Resolve loops, missing locations or excessive redirect chains."
+https://store.example.test/sale,High,On-page,title_missing,,Add a descriptive unique title.
+https://store.example.test/products/desk,Medium,Accessibility,alt_missing,1,Add appropriate alt attributes; decorative images may use empty alt.
+https://store.example.test/products/plant,Medium,Accessibility,alt_missing,1,Add appropriate alt attributes; decorative images may use empty alt.
+https://store.example.test/products/chair,Medium,On-page,description_missing,,Add a useful page-specific meta description where appropriate.
+https://store.example.test/sale,Medium,On-page,description_missing,,Add a useful page-specific meta description where appropriate.
+https://store.example.test/products/shelf,Medium,On-page,h1_missing,,Provide a meaningful main heading.
+https://store.example.test/products/lamp,Medium,Structured data,jsonld_invalid,Invalid JSON-LD,Correct JSON syntax; validate eligible schema separately.
+https://store.example.test/account,Medium,Indexability,sitemap_nonindexable,noindex,"Review sitemap membership for blocked, redirected, error or noindex URLs."
+https://store.example.test/international,Medium,Indexability,sitemap_nonindexable,canonicalized,"Review sitemap membership for blocked, redirected, error or noindex URLs."
+https://store.example.test/missing,Medium,Indexability,sitemap_nonindexable,error,"Review sitemap membership for blocked, redirected, error or noindex URLs."
+https://store.example.test/old-category,Medium,Indexability,sitemap_nonindexable,redirect,"Review sitemap membership for blocked, redirected, error or noindex URLs."
+https://store.example.test/private/stock,Medium,Indexability,sitemap_nonindexable,blocked,"Review sitemap membership for blocked, redirected, error or noindex URLs."
+https://store.example.test/hidden,Medium,Internal links,sitemap_orphan,Not found via followed links within crawl limits,Review sitemap URLs not discovered through followed links in this bounded crawl.
+https://store.example.test/products/desk,Medium,On-page,title_duplicate,2 candidate pages share this value,Review whether distinct pages deserve distinct titles.
+https://store.example.test/products/lamp,Medium,On-page,title_duplicate,2 candidate pages share this value,Review whether distinct pages deserve distinct titles.
+https://store.example.test/sale,Low,Indexability,canonical_missing,,Consider an explicit self-referencing canonical on indexable pages.
+https://store.example.test/help,Low,On-page,h1_multiple,2,Review heading hierarchy; multiple H1s are not inherently invalid.
+https://store.example.test/help,Low,Accessibility,lang_missing,,Declare the document language.
+https://store.example.test/international,Info,Indexability,canonical_other,https://store.example.test/missing,Check whether canonical consolidation is intentional.
+https://store.example.test/search?q=desk,Info,Indexability,canonical_other,https://store.example.test/collections,Check whether canonical consolidation is intentional.
+https://store.example.test/account,Info,Indexability,noindex,Meta robots or X-Robots-Tag,Confirm this exclusion is intentional; do not treat it as a ranking error.
+https://store.example.test/search?q=desk,Info,Indexability,noindex,Meta robots or X-Robots-Tag,Confirm this exclusion is intentional; do not treat it as a ranking error.
+https://store.example.test/loop-a,Info,Crawlability,redirect,https://store.example.test/loop-b,Update internal links to the final destination where appropriate.
+https://store.example.test/loop-b,Info,Crawlability,redirect,https://store.example.test/loop-a,Update internal links to the final destination where appropriate.
+https://store.example.test/old-category,Info,Crawlability,redirect,https://store.example.test/collections,Update internal links to the final destination where appropriate.
+https://store.example.test/private/stock,Info,Indexability,robots_blocked,available,Review whether blocking is intentional; blocked URLs were not fetched.

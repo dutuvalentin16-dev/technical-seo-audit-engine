@@ -1,0 +1,6 @@
+.git
+reports
+artifacts
+__pycache__
+.venv
+.env*

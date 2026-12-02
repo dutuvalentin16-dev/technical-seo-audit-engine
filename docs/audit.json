@@ -1,0 +1,1090 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "origin": "https://store.example.test",
+    "start": "https://store.example.test/",
+    "max_pages": 100,
+    "max_depth": 5,
+    "robots": "available",
+    "sitemap_complete": true,
+    "crawl_limited": false,
+    "sitemap_urls": 13,
+    "unvisited_sitemap_urls": 0,
+    "mode": "synthetic demo"
+  },
+  "summary": {
+    "urls": 28,
+    "issues": 32,
+    "severity": {
+      "Medium": 14,
+      "Low": 3,
+      "High": 6,
+      "Info": 8,
+      "Critical": 1
+    },
+    "states": {
+      "indexable_candidate": 19,
+      "noindex": 2,
+      "redirect": 3,
+      "error": 1,
+      "blocked": 1,
+      "non_html": 1,
+      "canonicalized": 1
+    },
+    "edges": 44
+  },
+  "pages": [
+    {
+      "url": "https://store.example.test/",
+      "depth": 0,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Example Store | Furniture and Home Essentials",
+      "description": "Browse the fictional example store and its catalog.",
+      "h1": 1,
+      "canonical": "https://store.example.test/",
+      "words": 122,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 16,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 1,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/account",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "noindex",
+      "title": "Account Area | Example Store",
+      "description": "Fictional account information.",
+      "h1": 1,
+      "canonical": "https://store.example.test/account",
+      "words": 90,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 0,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 2,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/assets/catalog.pdf",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "non_html",
+      "title": "",
+      "description": "",
+      "h1": 0,
+      "canonical": "",
+      "words": 0,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 0,
+      "lang": "",
+      "redirect_to": "",
+      "content_type": "application/pdf",
+      "issue_count": 0,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/collections",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Furniture Collections | Example Store",
+      "description": "Explore all fictional collections.",
+      "h1": 1,
+      "canonical": "https://store.example.test/collections",
+      "words": 110,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 10,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 0,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/guides",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Fictional Home Guide | Example Store",
+      "description": "A sample guide for furniture buyers.",
+      "h1": 1,
+      "canonical": "https://store.example.test/guides",
+      "words": 96,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 3,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 0,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/guides/care",
+      "depth": 2,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Furniture Care Guide | Example Store",
+      "description": "Fictional guide to care.",
+      "h1": 1,
+      "canonical": "https://store.example.test/guides/care",
+      "words": 92,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 0,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/guides/materials",
+      "depth": 2,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Furniture Materials Guide | Example Store",
+      "description": "Fictional guide to materials.",
+      "h1": 1,
+      "canonical": "https://store.example.test/guides/materials",
+      "words": 92,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 0,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/guides/measure",
+      "depth": 2,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Furniture Measure Guide | Example Store",
+      "description": "Fictional guide to measure.",
+      "h1": 1,
+      "canonical": "https://store.example.test/guides/measure",
+      "words": 92,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 0,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/help",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Help and Support | Example Store",
+      "description": "Sample help information.",
+      "h1": 2,
+      "canonical": "https://store.example.test/help",
+      "words": 92,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 0,
+      "lang": "",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 2,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/hidden",
+      "depth": 0,
+      "source": "sitemap",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Hidden Collection | Example Store",
+      "description": "An intentionally orphaned sitemap URL.",
+      "h1": 1,
+      "canonical": "https://store.example.test/hidden",
+      "words": 90,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 0,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 1,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/international",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "canonicalized",
+      "title": "International Store | Example Store",
+      "description": "Sample localized storefront.",
+      "h1": 1,
+      "canonical": "https://store.example.test/missing",
+      "words": 90,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 0,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 3,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/loop-a",
+      "depth": 1,
+      "source": "link",
+      "status": 302,
+      "state": "redirect",
+      "title": "",
+      "description": "",
+      "h1": 0,
+      "canonical": "",
+      "words": 0,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 0,
+      "lang": "",
+      "redirect_to": "https://store.example.test/loop-b",
+      "content_type": "",
+      "issue_count": 2,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/loop-b",
+      "depth": 1,
+      "source": "link",
+      "status": 302,
+      "state": "redirect",
+      "title": "",
+      "description": "",
+      "h1": 0,
+      "canonical": "",
+      "words": 0,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 0,
+      "lang": "",
+      "redirect_to": "https://store.example.test/loop-a",
+      "content_type": "",
+      "issue_count": 2,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/missing",
+      "depth": 1,
+      "source": "link",
+      "status": 404,
+      "state": "error",
+      "title": "",
+      "description": "",
+      "h1": 0,
+      "canonical": "",
+      "words": 0,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 0,
+      "lang": "",
+      "redirect_to": "",
+      "content_type": "",
+      "issue_count": 2,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/old-category",
+      "depth": 1,
+      "source": "link",
+      "status": 301,
+      "state": "redirect",
+      "title": "",
+      "description": "",
+      "h1": 0,
+      "canonical": "",
+      "words": 0,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 0,
+      "lang": "",
+      "redirect_to": "https://store.example.test/collections",
+      "content_type": "",
+      "issue_count": 2,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/private/stock",
+      "depth": 1,
+      "source": "link",
+      "status": 0,
+      "state": "blocked",
+      "title": "",
+      "description": "",
+      "h1": 0,
+      "canonical": "",
+      "words": 0,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 0,
+      "lang": "",
+      "redirect_to": "",
+      "content_type": "",
+      "issue_count": 2,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/products/chair",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Chair Collection | Example Store",
+      "description": "",
+      "h1": 1,
+      "canonical": "https://store.example.test/products/chair",
+      "words": 92,
+      "images": 1,
+      "missing_alt": 0,
+      "empty_alt": 1,
+      "structured_data": 1,
+      "internal_links": 2,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 2,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/products/clock",
+      "depth": 2,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Clock Collection | Example Store",
+      "description": "Explore the fictional clock collection.",
+      "h1": 1,
+      "canonical": "https://store.example.test/products/clock",
+      "words": 90,
+      "images": 1,
+      "missing_alt": 0,
+      "empty_alt": 1,
+      "structured_data": 1,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 0,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/products/desk",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Modern Furniture | Example Store",
+      "description": "Explore the fictional desk collection.",
+      "h1": 1,
+      "canonical": "https://store.example.test/products/desk",
+      "words": 90,
+      "images": 1,
+      "missing_alt": 1,
+      "empty_alt": 0,
+      "structured_data": 1,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 2,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/products/lamp",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Modern Furniture | Example Store",
+      "description": "Explore the fictional lamp collection.",
+      "h1": 1,
+      "canonical": "https://store.example.test/products/lamp",
+      "words": 90,
+      "images": 1,
+      "missing_alt": 0,
+      "empty_alt": 1,
+      "structured_data": 1,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 2,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/products/mirror",
+      "depth": 2,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Mirror Collection | Example Store",
+      "description": "Explore the fictional mirror collection.",
+      "h1": 1,
+      "canonical": "https://store.example.test/products/mirror",
+      "words": 90,
+      "images": 1,
+      "missing_alt": 0,
+      "empty_alt": 1,
+      "structured_data": 1,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 0,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/products/plant",
+      "depth": 2,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Plant Collection | Example Store",
+      "description": "Explore the fictional plant collection.",
+      "h1": 1,
+      "canonical": "https://store.example.test/products/plant",
+      "words": 90,
+      "images": 1,
+      "missing_alt": 1,
+      "empty_alt": 0,
+      "structured_data": 1,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 1,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/products/rug",
+      "depth": 2,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Rug Collection | Example Store",
+      "description": "Explore the fictional rug collection.",
+      "h1": 1,
+      "canonical": "https://store.example.test/products/rug",
+      "words": 90,
+      "images": 1,
+      "missing_alt": 0,
+      "empty_alt": 1,
+      "structured_data": 1,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 0,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/products/shelf",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Shelf Collection | Example Store",
+      "description": "Explore the fictional shelf collection.",
+      "h1": 0,
+      "canonical": "https://store.example.test/products/shelf",
+      "words": 89,
+      "images": 1,
+      "missing_alt": 0,
+      "empty_alt": 1,
+      "structured_data": 1,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 1,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/products/storage",
+      "depth": 2,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Storage Collection | Example Store",
+      "description": "Explore the fictional storage collection.",
+      "h1": 1,
+      "canonical": "https://store.example.test/products/storage",
+      "words": 90,
+      "images": 1,
+      "missing_alt": 0,
+      "empty_alt": 1,
+      "structured_data": 1,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 0,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/products/table",
+      "depth": 2,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "Table Collection | Example Store",
+      "description": "Explore the fictional table collection.",
+      "h1": 1,
+      "canonical": "https://store.example.test/products/table",
+      "words": 90,
+      "images": 1,
+      "missing_alt": 0,
+      "empty_alt": 1,
+      "structured_data": 1,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 0,
+      "in_sitemap": false
+    },
+    {
+      "url": "https://store.example.test/sale",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "indexable_candidate",
+      "title": "",
+      "description": "",
+      "h1": 1,
+      "canonical": "",
+      "words": 90,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 1,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 3,
+      "in_sitemap": true
+    },
+    {
+      "url": "https://store.example.test/search?q=desk",
+      "depth": 1,
+      "source": "link",
+      "status": 200,
+      "state": "noindex",
+      "title": "Search Results | Example Store",
+      "description": "A fictional product listing for the demonstration storefront.",
+      "h1": 1,
+      "canonical": "https://store.example.test/collections",
+      "words": 90,
+      "images": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "structured_data": 0,
+      "internal_links": 0,
+      "lang": "en",
+      "redirect_to": "",
+      "content_type": "text/html; charset=utf-8",
+      "issue_count": 2,
+      "in_sitemap": false
+    }
+  ],
+  "issues": [
+    {
+      "url": "https://store.example.test/missing",
+      "code": "http_error",
+      "severity": "Critical",
+      "category": "Crawlability",
+      "evidence": "404",
+      "action": "Investigate the response and restore or redirect the URL."
+    },
+    {
+      "url": "https://store.example.test/",
+      "code": "broken_internal_link",
+      "severity": "High",
+      "category": "Internal links",
+      "evidence": "https://store.example.test/missing",
+      "action": "Repair internal links to known HTTP errors."
+    },
+    {
+      "url": "https://store.example.test/products/chair",
+      "code": "broken_internal_link",
+      "severity": "High",
+      "category": "Internal links",
+      "evidence": "https://store.example.test/missing",
+      "action": "Repair internal links to known HTTP errors."
+    },
+    {
+      "url": "https://store.example.test/international",
+      "code": "canonical_target_error",
+      "severity": "High",
+      "category": "Indexability",
+      "evidence": "https://store.example.test/missing",
+      "action": "Point the canonical to a reachable, appropriate target."
+    },
+    {
+      "url": "https://store.example.test/loop-a",
+      "code": "redirect_problem",
+      "severity": "High",
+      "category": "Crawlability",
+      "evidence": "Loop or more than five observed hops",
+      "action": "Resolve loops, missing locations or excessive redirect chains."
+    },
+    {
+      "url": "https://store.example.test/loop-b",
+      "code": "redirect_problem",
+      "severity": "High",
+      "category": "Crawlability",
+      "evidence": "Loop or more than five observed hops",
+      "action": "Resolve loops, missing locations or excessive redirect chains."
+    },
+    {
+      "url": "https://store.example.test/sale",
+      "code": "title_missing",
+      "severity": "High",
+      "category": "On-page",
+      "evidence": "",
+      "action": "Add a descriptive unique title."
+    },
+    {
+      "url": "https://store.example.test/products/desk",
+      "code": "alt_missing",
+      "severity": "Medium",
+      "category": "Accessibility",
+      "evidence": "1",
+      "action": "Add appropriate alt attributes; decorative images may use empty alt."
+    },
+    {
+      "url": "https://store.example.test/products/plant",
+      "code": "alt_missing",
+      "severity": "Medium",
+      "category": "Accessibility",
+      "evidence": "1",
+      "action": "Add appropriate alt attributes; decorative images may use empty alt."
+    },
+    {
+      "url": "https://store.example.test/products/chair",
+      "code": "description_missing",
+      "severity": "Medium",
+      "category": "On-page",
+      "evidence": "",
+      "action": "Add a useful page-specific meta description where appropriate."
+    },
+    {
+      "url": "https://store.example.test/sale",
+      "code": "description_missing",
+      "severity": "Medium",
+      "category": "On-page",
+      "evidence": "",
+      "action": "Add a useful page-specific meta description where appropriate."
+    },
+    {
+      "url": "https://store.example.test/products/shelf",
+      "code": "h1_missing",
+      "severity": "Medium",
+      "category": "On-page",
+      "evidence": "",
+      "action": "Provide a meaningful main heading."
+    },
+    {
+      "url": "https://store.example.test/products/lamp",
+      "code": "jsonld_invalid",
+      "severity": "Medium",
+      "category": "Structured data",
+      "evidence": "Invalid JSON-LD",
+      "action": "Correct JSON syntax; validate eligible schema separately."
+    },
+    {
+      "url": "https://store.example.test/account",
+      "code": "sitemap_nonindexable",
+      "severity": "Medium",
+      "category": "Indexability",
+      "evidence": "noindex",
+      "action": "Review sitemap membership for blocked, redirected, error or noindex URLs."
+    },
+    {
+      "url": "https://store.example.test/international",
+      "code": "sitemap_nonindexable",
+      "severity": "Medium",
+      "category": "Indexability",
+      "evidence": "canonicalized",
+      "action": "Review sitemap membership for blocked, redirected, error or noindex URLs."
+    },
+    {
+      "url": "https://store.example.test/missing",
+      "code": "sitemap_nonindexable",
+      "severity": "Medium",
+      "category": "Indexability",
+      "evidence": "error",
+      "action": "Review sitemap membership for blocked, redirected, error or noindex URLs."
+    },
+    {
+      "url": "https://store.example.test/old-category",
+      "code": "sitemap_nonindexable",
+      "severity": "Medium",
+      "category": "Indexability",
+      "evidence": "redirect",
+      "action": "Review sitemap membership for blocked, redirected, error or noindex URLs."
+    },
+    {
+      "url": "https://store.example.test/private/stock",
+      "code": "sitemap_nonindexable",
+      "severity": "Medium",
+      "category": "Indexability",
+      "evidence": "blocked",
+      "action": "Review sitemap membership for blocked, redirected, error or noindex URLs."
+    },
+    {
+      "url": "https://store.example.test/hidden",
+      "code": "sitemap_orphan",
+      "severity": "Medium",
+      "category": "Internal links",
+      "evidence": "Not found via followed links within crawl limits",
+      "action": "Review sitemap URLs not discovered through followed links in this bounded crawl."
+    },
+    {
+      "url": "https://store.example.test/products/desk",
+      "code": "title_duplicate",
+      "severity": "Medium",
+      "category": "On-page",
+      "evidence": "2 candidate pages share this value",
+      "action": "Review whether distinct pages deserve distinct titles."
+    },
+    {
+      "url": "https://store.example.test/products/lamp",
+      "code": "title_duplicate",
+      "severity": "Medium",
+      "category": "On-page",
+      "evidence": "2 candidate pages share this value",
+      "action": "Review whether distinct pages deserve distinct titles."
+    },
+    {
+      "url": "https://store.example.test/sale",
+      "code": "canonical_missing",
+      "severity": "Low",
+      "category": "Indexability",
+      "evidence": "",
+      "action": "Consider an explicit self-referencing canonical on indexable pages."
+    },
+    {
+      "url": "https://store.example.test/help",
+      "code": "h1_multiple",
+      "severity": "Low",
+      "category": "On-page",
+      "evidence": "2",
+      "action": "Review heading hierarchy; multiple H1s are not inherently invalid."
+    },
+    {
+      "url": "https://store.example.test/help",
+      "code": "lang_missing",
+      "severity": "Low",
+      "category": "Accessibility",
+      "evidence": "",
+      "action": "Declare the document language."
+    },
+    {
+      "url": "https://store.example.test/international",
+      "code": "canonical_other",
+      "severity": "Info",
+      "category": "Indexability",
+      "evidence": "https://store.example.test/missing",
+      "action": "Check whether canonical consolidation is intentional."
+    },
+    {
+      "url": "https://store.example.test/search?q=desk",
+      "code": "canonical_other",
+      "severity": "Info",
+      "category": "Indexability",
+      "evidence": "https://store.example.test/collections",
+      "action": "Check whether canonical consolidation is intentional."
+    },
+    {
+      "url": "https://store.example.test/account",
+      "code": "noindex",
+      "severity": "Info",
+      "category": "Indexability",
+      "evidence": "Meta robots or X-Robots-Tag",
+      "action": "Confirm this exclusion is intentional; do not treat it as a ranking error."
+    },
+    {
+      "url": "https://store.example.test/search?q=desk",
+      "code": "noindex",
+      "severity": "Info",
+      "category": "Indexability",
+      "evidence": "Meta robots or X-Robots-Tag",
+      "action": "Confirm this exclusion is intentional; do not treat it as a ranking error."
+    },
+    {
+      "url": "https://store.example.test/loop-a",
+      "code": "redirect",
+      "severity": "Info",
+      "category": "Crawlability",
+      "evidence": "https://store.example.test/loop-b",
+      "action": "Update internal links to the final destination where appropriate."
+    },
+    {
+      "url": "https://store.example.test/loop-b",
+      "code": "redirect",
+      "severity": "Info",
+      "category": "Crawlability",
+      "evidence": "https://store.example.test/loop-a",
+      "action": "Update internal links to the final destination where appropriate."
+    },
+    {
+      "url": "https://store.example.test/old-category",
+      "code": "redirect",
+      "severity": "Info",
+      "category": "Crawlability",
+      "evidence": "https://store.example.test/collections",
+      "action": "Update internal links to the final destination where appropriate."
+    },
+    {
+      "url": "https://store.example.test/private/stock",
+      "code": "robots_blocked",
+      "severity": "Info",
+      "category": "Indexability",
+      "evidence": "available",
+      "action": "Review whether blocking is intentional; blocked URLs were not fetched."
+    }
+  ],
+  "edges": [
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/account"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/assets/catalog.pdf"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/collections"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/guides"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/help"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/international"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/loop-a"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/missing"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/old-category"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/private/stock"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/products/chair"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/products/desk"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/products/lamp"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/products/shelf"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/sale"
+    },
+    {
+      "source": "https://store.example.test/",
+      "target": "https://store.example.test/search?q=desk"
+    },
+    {
+      "source": "https://store.example.test/collections",
+      "target": "https://store.example.test/products/chair"
+    },
+    {
+      "source": "https://store.example.test/collections",
+      "target": "https://store.example.test/products/clock"
+    },
+    {
+      "source": "https://store.example.test/collections",
+      "target": "https://store.example.test/products/desk"
+    },
+    {
+      "source": "https://store.example.test/collections",
+      "target": "https://store.example.test/products/lamp"
+    },
+    {
+      "source": "https://store.example.test/collections",
+      "target": "https://store.example.test/products/mirror"
+    },
+    {
+      "source": "https://store.example.test/collections",
+      "target": "https://store.example.test/products/plant"
+    },
+    {
+      "source": "https://store.example.test/collections",
+      "target": "https://store.example.test/products/rug"
+    },
+    {
+      "source": "https://store.example.test/collections",
+      "target": "https://store.example.test/products/shelf"
+    },
+    {
+      "source": "https://store.example.test/collections",
+      "target": "https://store.example.test/products/storage"
+    },
+    {
+      "source": "https://store.example.test/collections",
+      "target": "https://store.example.test/products/table"
+    },
+    {
+      "source": "https://store.example.test/guides",
+      "target": "https://store.example.test/guides/care"
+    },
+    {
+      "source": "https://store.example.test/guides",
+      "target": "https://store.example.test/guides/materials"
+    },
+    {
+      "source": "https://store.example.test/guides",
+      "target": "https://store.example.test/guides/measure"
+    },
+    {
+      "source": "https://store.example.test/guides/care",
+      "target": "https://store.example.test/guides"
+    },
+    {
+      "source": "https://store.example.test/guides/materials",
+      "target": "https://store.example.test/guides"
+    },
+    {
+      "source": "https://store.example.test/guides/measure",
+      "target": "https://store.example.test/guides"
+    },
+    {
+      "source": "https://store.example.test/products/chair",
+      "target": "https://store.example.test/collections"
+    },
+    {
+      "source": "https://store.example.test/products/chair",
+      "target": "https://store.example.test/missing"
+    },
+    {
+      "source": "https://store.example.test/products/clock",
+      "target": "https://store.example.test/collections"
+    },
+    {
+      "source": "https://store.example.test/products/desk",
+      "target": "https://store.example.test/collections"
+    },
+    {
+      "source": "https://store.example.test/products/lamp",
+      "target": "https://store.example.test/collections"
+    },
+    {
+      "source": "https://store.example.test/products/mirror",
+      "target": "https://store.example.test/collections"
+    },
+    {
+      "source": "https://store.example.test/products/plant",
+      "target": "https://store.example.test/collections"
+    },
+    {
+      "source": "https://store.example.test/products/rug",
+      "target": "https://store.example.test/collections"
+    },
+    {
+      "source": "https://store.example.test/products/shelf",
+      "target": "https://store.example.test/collections"
+    },
+    {
+      "source": "https://store.example.test/products/storage",
+      "target": "https://store.example.test/collections"
+    },
+    {
+      "source": "https://store.example.test/products/table",
+      "target": "https://store.example.test/collections"
+    },
+    {
+      "source": "https://store.example.test/sale",
+      "target": "https://store.example.test/collections"
+    }
+  ]
+}

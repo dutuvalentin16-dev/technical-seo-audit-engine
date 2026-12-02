@@ -1,0 +1,29 @@
+url,status,state,title,description,h1,canonical,depth,source,words,images,missing_alt,structured_data,internal_links,issue_count,in_sitemap
+https://store.example.test/,200,indexable_candidate,Example Store | Furniture and Home Essentials,Browse the fictional example store and its catalog.,1,https://store.example.test/,0,link,122,0,0,0,16,1,True
+https://store.example.test/account,200,noindex,Account Area | Example Store,Fictional account information.,1,https://store.example.test/account,1,link,90,0,0,0,0,2,True
+https://store.example.test/assets/catalog.pdf,200,non_html,,,0,,1,link,0,0,0,0,0,0,False
+https://store.example.test/collections,200,indexable_candidate,Furniture Collections | Example Store,Explore all fictional collections.,1,https://store.example.test/collections,1,link,110,0,0,0,10,0,True
+https://store.example.test/guides,200,indexable_candidate,Fictional Home Guide | Example Store,A sample guide for furniture buyers.,1,https://store.example.test/guides,1,link,96,0,0,0,3,0,False
+https://store.example.test/guides/care,200,indexable_candidate,Furniture Care Guide | Example Store,Fictional guide to care.,1,https://store.example.test/guides/care,2,link,92,0,0,0,1,0,False
+https://store.example.test/guides/materials,200,indexable_candidate,Furniture Materials Guide | Example Store,Fictional guide to materials.,1,https://store.example.test/guides/materials,2,link,92,0,0,0,1,0,False
+https://store.example.test/guides/measure,200,indexable_candidate,Furniture Measure Guide | Example Store,Fictional guide to measure.,1,https://store.example.test/guides/measure,2,link,92,0,0,0,1,0,False
+https://store.example.test/help,200,indexable_candidate,Help and Support | Example Store,Sample help information.,2,https://store.example.test/help,1,link,92,0,0,0,0,2,False
+https://store.example.test/hidden,200,indexable_candidate,Hidden Collection | Example Store,An intentionally orphaned sitemap URL.,1,https://store.example.test/hidden,0,sitemap,90,0,0,0,0,1,True
+https://store.example.test/international,200,canonicalized,International Store | Example Store,Sample localized storefront.,1,https://store.example.test/missing,1,link,90,0,0,0,0,3,True
+https://store.example.test/loop-a,302,redirect,,,0,,1,link,0,0,0,0,0,2,False
+https://store.example.test/loop-b,302,redirect,,,0,,1,link,0,0,0,0,0,2,False
+https://store.example.test/missing,404,error,,,0,,1,link,0,0,0,0,0,2,True
+https://store.example.test/old-category,301,redirect,,,0,,1,link,0,0,0,0,0,2,True
+https://store.example.test/private/stock,0,blocked,,,0,,1,link,0,0,0,0,0,2,True
+https://store.example.test/products/chair,200,indexable_candidate,Chair Collection | Example Store,,1,https://store.example.test/products/chair,1,link,92,1,0,1,2,2,True
+https://store.example.test/products/clock,200,indexable_candidate,Clock Collection | Example Store,Explore the fictional clock collection.,1,https://store.example.test/products/clock,2,link,90,1,0,1,1,0,False
+https://store.example.test/products/desk,200,indexable_candidate,Modern Furniture | Example Store,Explore the fictional desk collection.,1,https://store.example.test/products/desk,1,link,90,1,1,1,1,2,True
+https://store.example.test/products/lamp,200,indexable_candidate,Modern Furniture | Example Store,Explore the fictional lamp collection.,1,https://store.example.test/products/lamp,1,link,90,1,0,1,1,2,True
+https://store.example.test/products/mirror,200,indexable_candidate,Mirror Collection | Example Store,Explore the fictional mirror collection.,1,https://store.example.test/products/mirror,2,link,90,1,0,1,1,0,False
+https://store.example.test/products/plant,200,indexable_candidate,Plant Collection | Example Store,Explore the fictional plant collection.,1,https://store.example.test/products/plant,2,link,90,1,1,1,1,1,False
+https://store.example.test/products/rug,200,indexable_candidate,Rug Collection | Example Store,Explore the fictional rug collection.,1,https://store.example.test/products/rug,2,link,90,1,0,1,1,0,False
+https://store.example.test/products/shelf,200,indexable_candidate,Shelf Collection | Example Store,Explore the fictional shelf collection.,0,https://store.example.test/products/shelf,1,link,89,1,0,1,1,1,True
+https://store.example.test/products/storage,200,indexable_candidate,Storage Collection | Example Store,Explore the fictional storage collection.,1,https://store.example.test/products/storage,2,link,90,1,0,1,1,0,False
+https://store.example.test/products/table,200,indexable_candidate,Table Collection | Example Store,Explore the fictional table collection.,1,https://store.example.test/products/table,2,link,90,1,0,1,1,0,False
+https://store.example.test/sale,200,indexable_candidate,,,1,,1,link,90,0,0,0,1,3,True
+https://store.example.test/search?q=desk,200,noindex,Search Results | Example Store,A fictional product listing for the demonstration storefront.,1,https://store.example.test/collections,1,link,90,0,0,0,0,2,False
